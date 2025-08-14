@@ -1,0 +1,13 @@
+# VS Code
+.vscode/
+
+# Build outputs
+build/
+*.obj
+*.pdb
+*.ilk
+*.exe
+
+# OS
+Thumbs.db
+.DS_Store
